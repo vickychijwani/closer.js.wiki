@@ -1,0 +1,1 @@
+[Understanding macros, how they're implemented, and gotchas](http://www.gigamonkeys.com/book/macros-defining-your-own.html)
